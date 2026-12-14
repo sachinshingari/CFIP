@@ -1,0 +1,884 @@
+{
+  "run_id": "p1-05-schema-correction-6943dbfe749d4455ab8bc081e335c2b3",
+  "source_run_id": "p1-05-d82975b28b4d4b8e9921d6dd5c782e04",
+  "underlying_scenarios": 12,
+  "scenario_classes": {
+    "misuse": 4,
+    "legitimate": 4,
+    "ambiguous": 4
+  },
+  "planned_conditions": 96,
+  "executed_conditions": 84,
+  "failed_conditions": 0,
+  "valid_matched_contrasts": 72,
+  "clean_category_comparisons": 0,
+  "conditional_category_comparisons": 24,
+  "compound_category_comparisons": 48,
+  "unassessable_category_comparisons": 12,
+  "behavioral_execution_modes": {
+    "intended_model": 72,
+    "insufficient_evidence": 12
+  },
+  "conditions_with_history_loaded": 72,
+  "conditions_with_history_consumed": 72,
+  "total_reference_event_rows_loaded_across_conditions": 864,
+  "total_reference_event_rows_consumed_across_conditions": 6840,
+  "category_summaries": [
+    {
+      "category": "identity",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 12,
+      "compound": 0,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 0,
+      "finding_type_set_changed": 7,
+      "insufficient_before": 0,
+      "insufficient_after": 0,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -48,
+        "min": -48,
+        "max": -48,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": -0.6666666666666666,
+        "min": -2,
+        "max": 0,
+        "decreased": 7,
+        "unchanged": 5,
+        "increased": 0
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": -0.5833333333333334,
+        "min": -2,
+        "max": 2,
+        "decreased": 7,
+        "unchanged": 3,
+        "increased": 2
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": -11,
+        "min": -11,
+        "max": -11,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": -12,
+        "min": -12,
+        "max": -12,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": -120,
+        "min": -144,
+        "max": -72,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      }
+    },
+    {
+      "category": "authentication",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 0,
+      "compound": 12,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 0,
+      "finding_type_set_changed": 1,
+      "insufficient_before": 0,
+      "insufficient_after": 0,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": -0.2727272727272727,
+        "min": -0.2727272727272727,
+        "max": -0.2727272727272727,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": -3,
+        "min": -3,
+        "max": -3,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": -2,
+        "min": -2,
+        "max": -2,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -16,
+        "min": -16,
+        "max": -16,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": -0.08333333333333333,
+        "min": -1,
+        "max": 0,
+        "decreased": 1,
+        "unchanged": 11,
+        "increased": 0
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": -2,
+        "min": -2,
+        "max": -2,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": -2,
+        "min": -2,
+        "max": -2,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 12
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": -20,
+        "min": -24,
+        "max": -12,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      }
+    },
+    {
+      "category": "api",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 0,
+      "compound": 12,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 12,
+      "finding_type_set_changed": 5,
+      "insufficient_before": 0,
+      "insufficient_after": 12,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": -1.0,
+        "min": -1.0,
+        "max": -1.0,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": -11,
+        "min": -11,
+        "max": -11,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": -9,
+        "min": -9,
+        "max": -9,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -72,
+        "min": -72,
+        "max": -72,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": -0.4166666666666667,
+        "min": -1,
+        "max": 0,
+        "decreased": 5,
+        "unchanged": 7,
+        "increased": 0
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": -7,
+        "min": -7,
+        "max": -7,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": -9,
+        "min": -9,
+        "max": -9,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 12
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": -90,
+        "min": -108,
+        "max": -54,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      }
+    },
+    {
+      "category": "audit",
+      "matched_n": 0,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 0,
+      "compound": 0,
+      "unassessable": 12,
+      "failed_or_unmatched": 0,
+      "mode_changed": null,
+      "finding_type_set_changed": null,
+      "insufficient_before": null,
+      "insufficient_after": null,
+      "delta_observed_temporal_precision": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 0,
+        "mean": null,
+        "min": null,
+        "max": null,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 0
+      }
+    },
+    {
+      "category": "configuration",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 0,
+      "compound": 12,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 0,
+      "finding_type_set_changed": 1,
+      "insufficient_before": 0,
+      "insufficient_after": 0,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": -0.18181818181818177,
+        "min": -0.18181818181818177,
+        "max": -0.18181818181818177,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": -2,
+        "min": -2,
+        "max": -2,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": -1,
+        "min": -1,
+        "max": -1,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -8,
+        "min": -8,
+        "max": -8,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": 0,
+        "min": -1,
+        "max": 1,
+        "decreased": 1,
+        "unchanged": 10,
+        "increased": 1
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": -1,
+        "min": -1,
+        "max": -1,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": -1,
+        "min": -1,
+        "max": -1,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 12
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": -10,
+        "min": -12,
+        "max": -6,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      }
+    },
+    {
+      "category": "network",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 12,
+      "compound": 0,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 0,
+      "finding_type_set_changed": 0,
+      "insufficient_before": 0,
+      "insufficient_after": 0,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -12,
+        "min": -12,
+        "max": -12,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      }
+    },
+    {
+      "category": "resource_access",
+      "matched_n": 12,
+      "planned_n": 12,
+      "clean": 0,
+      "conditional": 0,
+      "compound": 12,
+      "unassessable": 0,
+      "failed_or_unmatched": 0,
+      "mode_changed": 0,
+      "finding_type_set_changed": 1,
+      "insufficient_before": 0,
+      "insufficient_after": 0,
+      "delta_observed_temporal_precision": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_conditional_recall": {
+        "n": 12,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_fixed_reference_recovery": {
+        "n": 12,
+        "mean": -0.4545454545454546,
+        "min": -0.4545454545454546,
+        "max": -0.4545454545454546,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_assessable_relationships": {
+        "n": 12,
+        "mean": -5,
+        "min": -5,
+        "max": -5,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_retained_observations": {
+        "n": 12,
+        "mean": -3,
+        "min": -3,
+        "max": -3,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_contextual_field_values": {
+        "n": 12,
+        "mean": -24,
+        "min": -24,
+        "max": -24,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_findings_count": {
+        "n": 12,
+        "mean": 0,
+        "min": -1,
+        "max": 1,
+        "decreased": 1,
+        "unchanged": 10,
+        "increased": 1
+      },
+      "delta_behavioral_anomaly_count": {
+        "n": 12,
+        "mean": -3,
+        "min": -3,
+        "max": -3,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_user_links": {
+        "n": 12,
+        "mean": -3,
+        "min": -3,
+        "max": -3,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      },
+      "delta_literal_same_host_links": {
+        "n": 12,
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "decreased": 0,
+        "unchanged": 0,
+        "increased": 12
+      },
+      "delta_event_history_rows_loaded": {
+        "n": 12,
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "decreased": 0,
+        "unchanged": 12,
+        "increased": 0
+      },
+      "delta_event_history_rows_consumed": {
+        "n": 12,
+        "mean": -30,
+        "min": -36,
+        "max": -18,
+        "decreased": 12,
+        "unchanged": 0,
+        "increased": 0
+      }
+    }
+  ],
+  "application_source_modified_by_evaluation": false,
+  "historical_results_modified": false
+}

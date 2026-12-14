@@ -1,0 +1,843 @@
+{
+  "case_count": 75,
+  "conditions": {
+    "A_context_only": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": null,
+      "conventional_enabled": false,
+      "conventional_finding_coverage": null,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 16,
+        "fp": 0,
+        "tn": 44,
+        "tp": 0
+      },
+      "credential_misuse_matrix": {
+        "fn": 30,
+        "fp": 0,
+        "tn": 30,
+        "tp": 0
+      },
+      "credential_suspicions_in_misuse": 0,
+      "execution_modes": {
+        "disabled": 75
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "low": 23,
+        "medium": 52
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.3,
+            1.0
+          ],
+          "slots_at_cutoff": 10,
+          "top_k_membership_determined": false
+        }
+      },
+      "native_priority_misuse_auc": 0.8833333333333333,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 10,
+          "top_k_membership_determined": false
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": null,
+      "unsupported_suspicions": []
+    },
+    "B_conventional_context": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": null,
+      "conventional_enabled": true,
+      "conventional_finding_coverage": 15,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": 15
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 8,
+        "fp": 0,
+        "tn": 44,
+        "tp": 8
+      },
+      "credential_misuse_matrix": {
+        "fn": 22,
+        "fp": 0,
+        "tn": 30,
+        "tp": 8
+      },
+      "credential_suspicions_in_misuse": 8,
+      "execution_modes": {
+        "disabled": 75
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "high": 8,
+        "low": 23,
+        "medium": 44
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 8,
+          "cutoff_score": 61.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 8,
+          "cutoff_score": 61.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 7,
+          "cutoff_score": 26.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": false
+        }
+      },
+      "native_priority_misuse_auc": 0.9416666666666667,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 8,
+          "cutoff_score": 61.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 8,
+          "cutoff_score": 61.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 7,
+          "cutoff_score": 26.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": false
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": null,
+      "unsupported_suspicions": []
+    },
+    "C_isolation_forest_context": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": {
+        "fn": 135,
+        "fp": 0,
+        "tn": 585,
+        "tp": 0
+      },
+      "conventional_enabled": false,
+      "conventional_finding_coverage": null,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 16,
+        "fp": 0,
+        "tn": 44,
+        "tp": 0
+      },
+      "credential_misuse_matrix": {
+        "fn": 30,
+        "fp": 0,
+        "tn": 30,
+        "tp": 0
+      },
+      "credential_suspicions_in_misuse": 0,
+      "execution_modes": {
+        "insufficient_evidence": 51,
+        "intended_model": 24
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "low": 23,
+        "medium": 52
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": null,
+          "precision_bounds": [
+            0.3,
+            1.0
+          ],
+          "slots_at_cutoff": 10,
+          "top_k_membership_determined": false
+        }
+      },
+      "native_priority_misuse_auc": 0.8833333333333333,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": false
+        },
+        "6": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 6,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 37,
+          "cutoff_score": 25.0,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 10,
+          "top_k_membership_determined": false
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": {
+        "fn": 135,
+        "fp": 0,
+        "tn": 585,
+        "tp": 0
+      },
+      "unsupported_suspicions": []
+    },
+    "D_historical_temporal_sequence_context": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": {
+        "fn": 20,
+        "fp": 57,
+        "tn": 528,
+        "tp": 115
+      },
+      "conventional_enabled": false,
+      "conventional_finding_coverage": null,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 44,
+        "tp": 16
+      },
+      "credential_misuse_matrix": {
+        "fn": 14,
+        "fp": 0,
+        "tn": 30,
+        "tp": 16
+      },
+      "credential_suspicions_in_misuse": 16,
+      "execution_modes": {
+        "disabled": 75
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "high": 16,
+        "low": 23,
+        "medium": 36
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 64.61,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 64.11,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 62.83,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "native_priority_misuse_auc": 0.9383333333333334,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 64.61,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 64.11,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": false
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 62.83,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": {
+        "fn": 135,
+        "fp": 0,
+        "tn": 585,
+        "tp": 0
+      },
+      "unsupported_suspicions": []
+    },
+    "E_all_behavioral_context": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": {
+        "fn": 7,
+        "fp": 464,
+        "tn": 121,
+        "tp": 128
+      },
+      "conventional_enabled": false,
+      "conventional_finding_coverage": null,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": null
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": null
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 44,
+        "tp": 16
+      },
+      "credential_misuse_matrix": {
+        "fn": 14,
+        "fp": 0,
+        "tn": 30,
+        "tp": 16
+      },
+      "credential_suspicions_in_misuse": 16,
+      "execution_modes": {
+        "intended_model": 75
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "high": 16,
+        "low": 23,
+        "medium": 36
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 69.94,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 68.6,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 67.74,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "native_priority_misuse_auc": 0.9394444444444444,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 69.94,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 68.6,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 67.74,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": {
+        "fn": 9,
+        "fp": 462,
+        "tn": 123,
+        "tp": 126
+      },
+      "unsupported_suspicions": []
+    },
+    "F_integrated_cfip": {
+      "ambiguous_abstentions": 15,
+      "ambiguous_cases": 15,
+      "ambiguous_not_abstained_and_reviewed": [],
+      "binary_cases": 60,
+      "composite_event_matrix": {
+        "fn": 7,
+        "fp": 464,
+        "tn": 121,
+        "tp": 128
+      },
+      "conventional_enabled": true,
+      "conventional_finding_coverage": 15,
+      "conventional_finding_coverage_by_stratum": {
+        "ambiguous": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "beyond_rule_misuse": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "legitimate_unusual": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "routine_benign": {
+          "cases": 15,
+          "cases_with_findings": 0
+        },
+        "rule_covered_misuse": {
+          "cases": 15,
+          "cases_with_findings": 15
+        }
+      },
+      "credential_evidence_supported_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 44,
+        "tp": 16
+      },
+      "credential_misuse_matrix": {
+        "fn": 14,
+        "fp": 0,
+        "tn": 30,
+        "tp": 16
+      },
+      "credential_suspicions_in_misuse": 16,
+      "execution_modes": {
+        "intended_model": 75
+      },
+      "input_risk_only_misuse_auc": 0.5,
+      "insufficient_misuse": 14,
+      "native_priority_band_counts": {
+        "high": 16,
+        "low": 23,
+        "medium": 36
+      },
+      "native_priority_misuse_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 70.94,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 2,
+          "cutoff_score": 69.44,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": true
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 68.55,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "native_priority_misuse_auc": 0.9477777777777778,
+      "native_priority_review_at_k": {
+        "3": {
+          "cases_at_cutoff": 3,
+          "cutoff_score": 70.94,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 3,
+          "top_k_membership_determined": true
+        },
+        "6": {
+          "cases_at_cutoff": 2,
+          "cutoff_score": 69.44,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 2,
+          "top_k_membership_determined": true
+        },
+        "10": {
+          "cases_at_cutoff": 1,
+          "cutoff_score": 68.55,
+          "precision": 1.0,
+          "precision_bounds": [
+            1.0,
+            1.0
+          ],
+          "slots_at_cutoff": 1,
+          "top_k_membership_determined": true
+        }
+      },
+      "review_matrix": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 23,
+        "tp": 37
+      },
+      "statistical_event_matrix": {
+        "fn": 9,
+        "fp": 462,
+        "tn": 123,
+        "tp": 126
+      },
+      "unsupported_suspicions": []
+    }
+  },
+  "execution_count": 450
+}
