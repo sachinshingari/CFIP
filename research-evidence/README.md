@@ -43,7 +43,7 @@ the scope of the doctoral evaluation.
 
 | Document | Description |
 |---|---|
-| [Practitioner Research and Mixed-Method Evidence](./practitioner/CFIP_Practitioner_Research_and_Mixed_Method_Evidence_2026-12-13.docx) | Consolidated practitioner research and mixed-method findings. |
+| [Practitioner Research and Mixed-Method Evidence](./practitioner/CFIP_Practitioner_Research_and_Mixed_Method_Evidence.docx) | Consolidated practitioner research and mixed-method findings. |
 | [EDII Theoretical and Architectural Foundations](./theoretical/CFIP_EDII_Theoretical_and_Architectural_Foundations.docx) | Theoretical foundations, conceptual development and architectural interpretation of EDII. |
 | [Consolidated Technical Validation and Evidence Traceability](./technical/CFIP_Consolidated_Technical_Validation_and_Evidence_Traceability.docx) | Consolidated technical evaluation and associated evidence pathways. |
 | [Dataset Inventory and Provenance — Academic Report](./datasets/CFIP_Dataset_Inventory_and_Provenance.docx) | Dataset characteristics, provenance, historical results and documented usage boundaries. |
@@ -79,7 +79,7 @@ decision validity.
 - [Proposition 3 Evidence Index](./p3/README.md)
 - [Historical Requirement Matrix — PROP03D](./p3/P3_Historical_Requirement_Matrix_PROP03D.md)
 - [Integrated Architecture and Decision Validity Framework](./p3/P3_Integrated_Architecture_and_DVF.md)
-- [Local SLM Supplementary Evaluation — 13 December 2026](./p3/SLM_Followup_2026-12-13.md)
+- [Consolidated Local SLM and Local RAG Follow-up — 13–14 December 2026](./p3/SLM_Followup_2026-12-14.md)
 - [External AI and Citation Audit](./p3/External_AI_and_Citation_Audit.md)
 - [Local RAG and Forecasting](./p3/Local_RAG_and_Forecasting.md)
 

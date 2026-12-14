@@ -18,7 +18,9 @@ The register includes the dataset Word report and Excel workbook, the governance
 
 Historical findings and acceptance criteria are preserved. Supplementary development results, native model executions, offline verification of saved outputs, and overlapping regression runs are separately identified. The 14 December workload pilot and verifier recheck do not establish independent semantic accuracy or operational response-time guarantees. Local SLM and external GPT-5.5 assessments have distinct evidence bases and denominators. Deferred evaluations are future research directions, not prerequisites for the present theoretical study.
 
-Relevant resources: [Proposition 3 index](../p3/README.md), [consolidated SLM and Local RAG follow-up](../p3/SLM_Followup_2026-12-13.md), [technical validation](../technical/CFIP_Consolidated_Technical_Validation_and_Evidence_Traceability.docx), and [deferred evaluation register](../future-research/Deferred_Evaluation_Register.docx).
+Relevant resources: [Proposition 3 index](../p3/README.md), [consolidated SLM and Local RAG follow-up](../p3/SLM_Followup_2026-12-14.md), [technical validation](../technical/CFIP_Consolidated_Technical_Validation_and_Evidence_Traceability.docx), and [deferred evaluation register](../future-research/Deferred_Evaluation_Register.docx).
+
+The consolidated 14 December follow-up is the current reference. If the separate 13 December report is retained, treat it as a prior version, not another independent evaluation.
 
 ## 3. Package integrity
 
