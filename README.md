@@ -1,4 +1,5 @@
 # CFIP — Cloud Forensics Intelligence Platform
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25194287.svg)](https://doi.org/10.5281/zenodo.25194287)
 
 Doctoral research evidence, theoretical foundations, technical validation and evidence traceability for behaviour-driven detection and investigation of credential misuse in multi-cloud environments.
 
@@ -11,6 +12,23 @@ Doctoral research evidence, theoretical foundations, technical validation and ev
 **Theoretical Contribution:** Evidence-Dependent Investigative Intelligence (EDII)
 
 **Evidence Package:** December 2026
+
+## Permanent Research Evidence Archive
+
+The supplementary research evidence associated with this
+doctoral thesis is archived in Zenodo to support persistent
+academic referencing, research transparency and version-specific
+evidence traceability.
+
+**Digital Object Identifier (DOI):**
+[10.5281/zenodo.25194287](https://doi.org/10.5281/zenodo.25194287)
+
+**GitHub Repository:**
+[CFIP Research Evidence](https://github.com/sachinshingari/CFIP)
+
+**Associated GitHub Release:**
+[Doctoral Thesis Supplementary Research Evidence](https://github.com/sachinshingari/CFIP/releases/tag/thesis-evidence-2026-12-14)
+
 
 ---
 
